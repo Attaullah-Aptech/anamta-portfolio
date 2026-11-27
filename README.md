@@ -63,7 +63,7 @@ Until you add a key, the form **does not pretend to send**. It says it isn't con
 
 ### Vercel (recommended)
 1. Push this folder to a GitHub repository.
-2. On <https://vercel.com> → **Add New Project** → import the repo. Vercel detects Vite automatically (build: `npm run build`, output: `dist`).
+2. On <https://vercel.com> → **Add New Project** → import the repo. Settings come from [`vercel.json`](vercel.json) (Vite, `npm run build`, output `dist`, `/resume` redirect, asset caching and security headers), so leave the dashboard defaults as they are.
 3. **Settings → Environment Variables**: add `VITE_WEB3FORMS_KEY`.
 4. Deploy. Then put the live URL in `website:` in `profile.ts` (it adds canonical/OG tags and a Portfolio link on the resume) and push again.
 

@@ -9,6 +9,9 @@
     "typecheck": "tsc --noEmit"
   },
   "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "dependencies": {
     "@react-pdf/renderer": "^4.9.2",
     "react": "^19.3.1",
